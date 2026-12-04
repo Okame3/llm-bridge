@@ -265,4 +265,4 @@ node --test tests/bridge.test.mjs tests/api.test.mjs tests/exit.test.mjs
 
 ## ライセンス
 
-未定。
+MIT（[LICENSE](LICENSE)）。
