@@ -1,0 +1,11 @@
+{
+  "name": "llm-bridge",
+  "version": "0.0.0",
+  "private": true,
+  "description": "One entry point (createLLM) for calling Codex, Claude Code, or the Anthropic API from small web apps; the provider is chosen in a settings file.",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/bridge.test.mjs tests/api.test.mjs tests/exit.test.mjs"
+  }
+}
